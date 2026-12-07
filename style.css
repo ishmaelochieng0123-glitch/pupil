@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+  background: linear-gradient(90deg, black, grey, white) ;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.container{
+    text-align: center;
+    justify-content: center;
+    display: inherit;
+    background: #000;
+    width: 50%;
+    height: 14cm;
+    margin-top: 100px;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 20px;
+    position: sticky;
+}
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    float: left;
+    color: red;
+    position: sticky;
+    margin-left: 10px;
+}
+.nav-link{
+    display: flex;
+    gap: 25px;
+}
+.nav-link a{
+    color: #fff;
+    text-decoration: none;
+}
